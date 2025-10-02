@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sertifikat</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .fade-in { animation: fadeIn 0.3s ease-in-out; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+  </style>
+</head>
+<body class="bg-[#82cfc2] min-h-screen flex flex-col">
+
+  <!-- HEADER -->
+  <header class="bg-white shadow-md py-3 text-center">
+    <h1 class="font-bold text-3xl">SERTIFIKAT</h1>
+  </header>
+
+  <!-- GRID GAMBAR -->
+  <main class="flex-1 px-6 md:px-16 py-6">
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+      <img src="network.jpg" alt="Sertifikat 1" class="w-full h-auto object-contain rounded-lg shadow-md cursor-pointer" onclick="openModal(this)">
+      <img src="vmf.jpg" alt="Sertifikat 2" class="w-full h-auto object-contain rounded-lg shadow-md cursor-pointer" onclick="openModal(this)">
+      <img src="phyton.jpg" alt="Sertifikat 3" class="w-full h-auto object-contain rounded-lg shadow-md cursor-pointer" onclick="openModal(this)">
+      <img src="phyton.jpg" alt="Sertifikat 4" class="w-full h-auto object-contain rounded-lg shadow-md cursor-pointer" onclick="openModal(this)">
+      <img src="linux.jpg" alt="Sertifikat 5" class="w-full h-auto object-contain rounded-lg shadow-md cursor-pointer" onclick="openModal(this)">
+      <img src="idn.jpg" alt="Sertifikat 6" class="w-full h-auto object-contain rounded-lg shadow-md cursor-pointer" onclick="openModal(this)">
+      <img src="fortinet1.jpg" alt="Sertifikat 7" class="w-full h-auto object-contain rounded-lg shadow-md cursor-pointer" onclick="openModal(this)">
+      <img src="fortinet2.jpg" alt="Sertifikat 8" class="w-full h-auto object-contain rounded-lg shadow-md cursor-pointer" onclick="openModal(this)">
+      <img src="fortinet3.jpg" alt="Sertifikat 9" class="w-full h-auto object-contain rounded-lg shadow-md cursor-pointer" onclick="openModal(this)">
+      <img src="redhat.jpg" alt="Sertifikat 10" class="w-full h-auto object-contain rounded-lg shadow-md cursor-pointer" onclick="openModal(this)">
+      <img src="radnext.png" alt="Sertifikat 11" class="w-full h-auto object-contain rounded-lg shadow-md cursor-pointer" onclick="openModal(this)">
+      <img src="ccna.jpg" alt="Sertifikat 12" class="w-full h-auto object-contain rounded-lg shadow-md cursor-pointer" onclick="openModal(this)">
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-white py-3 px-6 shadow-inner flex justify-end items-center">
+    <button
+      onclick="history.back()"
+      class="px-6 py-2 bg-[#ebbb91] text-white text-lg rounded-full shadow-md hover:bg-[#d0a17c] transition">
+      Back
+    </button>
+  </footer>
+
+  <!-- MODAL POPUP GAMBAR -->
+  <div id="imgModal" class="hidden fixed inset-0 bg-black bg-opacity-80 flex items-center justify-center z-50">
+    <span class="absolute top-6 right-8 text-white text-4xl font-bold cursor-pointer" onclick="closeModal()">&times;</span>
+    <img id="modalImage" src="" class="max-h-[90%] max-w-[90%] rounded-lg shadow-lg fade-in">
+  </div>
+
+  <script>
+    function openModal(img) {
+      document.getElementById("imgModal").classList.remove("hidden");
+      document.getElementById("modalImage").src = img.src;
+    }
+    function closeModal() {
+      document.getElementById("imgModal").classList.add("hidden");
+    }
+    // Tutup modal kalau klik area hitam
+    document.getElementById("imgModal").addEventListener("click", function(e) {
+      if (e.target === this) closeModal();
+    });
+  </script>
+
+</body>
+</html>

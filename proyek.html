@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyek - Jihan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Mogra&family=Rokkitt&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Rokkitt', serif;
+      background: #82cfc2;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* HEADER */
+    .header {
+      background: #fff;
+      padding: 20px;
+      text-align: center;
+      font-family: 'Mogra', cursive;
+      font-size: 36px;
+      font-weight: bold;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    /* CONTENT */
+    .content {
+      flex: 1;
+      padding: 40px;
+      text-align: center;
+    }
+
+    .projects {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+      margin-bottom: 30px;
+    }
+
+    .projects a img {
+      width: 280px;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .projects a img:hover {
+      transform: scale(1.05);
+    }
+
+    .link {
+      font-size: 20px;
+      margin-top: 20px;
+    }
+
+    .link a {
+      color: black;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* FOOTER */
+    .footer {
+      background: #fff;
+      padding: 20px;
+      display: flex;
+      justify-content: flex-end; /* tombol ke kanan */
+      box-shadow: 0 -2px 4px rgba(0,0,0,0.1);
+    }
+
+    .footer a {
+      text-decoration: none;
+    }
+
+    .footer button {
+      border: none;
+      background: #ebbb91;
+      color: white;
+      padding: 12px 40px;
+      border-radius: 40px;
+      font-weight: bold;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .footer button:hover {
+      background: #d0a17c;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <div class="header">
+    PROYEK
+  </div>
+
+  <!-- CONTENT -->
+  <div class="content">
+    <div class="projects">
+      <a href="https://drive.google.com/file/d/1X32J_Ux4Y-TAPbGGWJoK1HGK82RwVSYC/view?usp=drive_link" target="_blank">
+        <img src="Picture1.png" alt="MTCNA Module">
+      </a>
+      <a href="https://drive.google.com/file/d/1D9lAQapMuGz8qgVgZALZmNglX7FWgbFZ/view?usp=drive_link" target="_blank">
+        <img src="Picture2.png" alt="Debian 12 Module">
+      </a>
+      <a href="https://drive.google.com/file/d/1tfLXAkIALDnuu1dVxHRl4v8qCaXl8WWI/view?usp=drive_link" target="_blank">
+        <img src="Picture3.png" alt="CCNA Module">
+    </div>
+    <div class="link">
+      karya lain : 
+      <a href="https://jihansyatsal.blogspot.com/" target="_blank">
+        jihansyatsal.blogspot
+      </a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <a href="about.html"><button>BACK</button></a>
+  </div>
+
+</body>
+</html>

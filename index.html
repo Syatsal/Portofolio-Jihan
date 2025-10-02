@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Jihan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Mogra&family=Molengo&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      background: #fff; 
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .container {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* HEADER */
+    .header {
+      background: #fff;
+      padding: 15px 40px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: bold;
+      font-size: 20px;
+      color: #ffffff;
+    }
+
+    .content {
+      display: flex;
+      flex: 1;
+    }
+
+    .left {
+      width: 50%;
+      background: #ffeb8a;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .left h1 {
+      font-family: 'Mogra', cursive;
+      font-size: 64px;
+      margin: 0;
+    }
+
+    .left h2 {
+      font-style: italic;
+      font-weight: bold;
+      font-size: 45px;
+      margin: 10px 0;
+    }
+
+    .left p {
+      font-size: 20px;
+      margin: 0;
+    }
+
+    .right {
+      width: 50%;
+    }
+
+    .right img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* FOOTER */
+    .buttons {
+      display: flex;
+      justify-content: space-between;
+      padding: 15px 40px;
+      background: #fff;
+      box-shadow: 0 -2px 4px rgba(0,0,0,0.1);
+    }
+
+    .buttons button {
+      border: none;
+      padding: 10px 40px;
+      border-radius: 20px;
+      font-weight: bold;
+      font-size: 16px;
+      cursor: pointer;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .cv-btn {
+      background: #f78b32;
+      color: #ffffff;
+    }
+
+    .next-btn {
+      background: #f78b32;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- HEADER -->
+    <div class="header">
+      -
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content">
+      <div class="left">
+        <h1>WELCOME</h1>
+        <h2>Hallo, Nama saya Jihan</h2>
+        <p>Siap kenal aku lebih jauh?<br>Klik Next sekarang juga.</p>
+      </div>
+      <div class="right">
+        <img src="foto1.jpg" alt="Foto Jihan">
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="buttons">
+       <button class="cv-btn" onclick="downloadCV()"> CV</button>
+
+  <script>
+    function downloadCV() {
+      const link = document.createElement('a');
+      link.href = "https://drive.google.com/uc?export=download&id=1FhobHvNYgEuyWfSkp9kN0qLFMFOdPIFy";
+      link.setAttribute("download", "CV-Jihan.pdf");
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+    }
+  </script>
+
+      <button class="next-btn">
+        <a href="about.html" style="text-decoration: none; color: white;">
+        NEXT
+        </a>
+      </button>
+    </div>
+  </div>
+</body>
+</html>

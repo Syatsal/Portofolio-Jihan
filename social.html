@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sosial Media - Jihan</title>
+
+  <!-- FONT -->
+  <link href="https://fonts.googleapis.com/css2?family=Mogra&family=Salsa&display=swap" rel="stylesheet">
+  <!-- ICONS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Salsa', cursive;
+      min-height: 100vh;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* BACKGROUND LAYER */
+    .background {
+      position: absolute;
+      inset: 0;
+      background: #ffe38a;
+      clip-path: polygon(0 0, 100% 0, 100% 65%, 0 100%);
+      z-index: 0; /* tetap di belakang */
+    }
+
+    /* CONTENT */
+    .content {
+      position: relative;
+      z-index: 1; /* konten di atas background */
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 80px 100px;
+    }
+
+    /* KIRI */
+    .social {
+      max-width: 480px;
+      color: #000;
+    }
+
+    .social h1 {
+      font-family: 'Mogra', cursive;
+      font-size: 48px;
+      margin-bottom: 50px;
+      margin-left: 20px;
+      text-align: center;
+    }
+
+    .social-links {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      margin-left: 30px;
+    }
+
+    .social-links a {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+      color: black;
+      font-size: 22px;
+    }
+
+    .social-links a i {
+      font-size: 26px;
+      color: #444;
+      width: 30px;
+      text-align: center;
+      margin-left: 30px;
+    }
+
+    /* FOTO KANAN */
+    .photo img {
+      width: 340px;
+      height: 340px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 8px solid #fff;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+    }
+
+    /* FOOTER TOMBOL */
+    .footer {
+      position: absolute;
+      bottom: 40px;
+      right: 50px;
+      text-align: right;
+      z-index: 1;
+    }
+
+    .footer h2 {
+      font-family: 'Mogra', cursive;
+      font-size: 22px;
+      margin-bottom: 30px;
+      margin-right: 60px;
+    }
+
+    .footer .buttons {
+      display: flex;
+      justify-content: flex-end;
+      gap: 18px;
+    }
+
+    .footer a {
+      text-decoration: none;
+      background: #ebbb91;
+      color: white;
+      padding: 12px 36px;
+      border-radius: 40px;
+      font-size: 16px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .footer a:hover {
+      background: #d0a17c;
+    }
+  </style>
+</head>
+<body>
+  <!-- BACKGROUND -->
+  <div class="background"></div>
+
+  <!-- MAIN CONTENT -->
+  <div class="content">
+    <!-- SOCIAL LINKS -->
+    <div class="social">
+      <h1>Sosial media</h1>
+      <div class="social-links">
+        <a href="https://wa.me/qr/B2HFMQXTBKXEI1" target="_blank"><i class="fab fa-whatsapp"></i> +62 881-0269-10314</a>
+     <a href="https://mail.google.com/mail/?view=cm&fs=1&to=Jihansyathirah09@gmail.com&su=Halo%20Jihan&body=Isi%20pesan%20saya%20di%20sini" target="_blank">
+  <i class="fas fa-envelope"></i> Jihansyathirah09@gmail.com
+</a>
+        <a href="https://www.tiktok.com/@ji.syatsal_" target="_blank"><i class="fab fa-tiktok"></i> @Ji.syatsal_</a>
+        <a href="https://www.instagram.com/ji.savila_" target="_blank"><i class="fab fa-instagram"></i> @Ji.savila_</a>
+        <a href="https://www.instagram.com/ji.sarla_" target="_blank"><i class="fab fa-instagram"></i> @Ji.sarla_</a>
+      </div>
+    </div>
+
+    <!-- PHOTO -->
+    <div class="photo">
+      <img src="foto7.jpg" alt="Foto">
+    </div>
+  </div>
+
+  <!-- FOOTER BUTTON -->
+  <div class="footer">
+    <h2>Ingin Kembali?</h2>
+    <div class="buttons">
+      <a href="index.html">WELCOME</a>
+      <a href="about.html">ABOUT ME</a>
+    </div>
+  </div>
+</body>
+</html>
